@@ -1,0 +1,39 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+
+# Environment and credential files
+.env
+.env.*
+*.env
+!.env.example
+!.env.*.example
+!*.env.example
+*.credentials
+credentials.*
+secrets/
+.secrets/
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+
+# Editor and OS temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

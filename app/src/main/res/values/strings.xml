@@ -1,0 +1,4 @@
+<resources>
+    <string name="auxi_nfc_service_desc">AUXI peer pairing</string>
+    <string name="auxi_nfc_aid_desc">AUXI direct transfer handshake</string>
+</resources>
